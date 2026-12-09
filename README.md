@@ -20,7 +20,7 @@ I am a BBA candidate at Emory University's Goizueta Business School and an AI Re
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/row-grant-copilot-mobile-dark.svg" />
   <source media="(max-width: 600px)" srcset="assets/row-grant-copilot-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/row-grant-copilot-dark.svg" />
-  <img width="100%" src="assets/row-grant-copilot-light.svg" alt="Grant Copilot. Gives nonprofit grant writers cited U.S. Census evidence for every claim they make to a funder." />
+  <img width="100%" src="assets/row-grant-copilot-light.svg" alt="Grant Copilot. Gives nonprofit grant writers cited Census, HMDA, CDC PLACES, and SBA evidence for every funder claim." />
 </picture></a>
 <a href="#sas-migration"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/row-sas-migration-mobile-dark.svg" />
@@ -44,7 +44,7 @@ I am a BBA candidate at Emory University's Goizueta Business School and an AI Re
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sheet-grant-mobile-dark.svg" />
   <source media="(max-width: 600px)" srcset="assets/sheet-grant-mobile-light.svg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/sheet-grant-dark.svg" />
-  <img width="100%" src="assets/sheet-grant-light.svg" alt="Grant Copilot. Census evidence for grant writers, cited down to the variable. Emory University, 2026. Private repository, demo on request. Business problem: Small nonprofits need quantitative evidence of community need to win grants, but U.S. Census data spans thousands of variables and releases, and few nonprofits have analysts to navigate it. Solution: A grant writer asks a question in plain English and receives a cited narrative of statistics, trends, and peer comparisons, each traceable to a specific Census variable, year, and geography. My contributions: Peer-matching logic across Census releases, multi-year queries, session-aware follow-up questions, redesigned response interface, and export integrity. Built with Python, Gemini / Vertex AI, FAISS, SpatiaLite, Census ACS, Docker." />
+  <img width="100%" src="assets/sheet-grant-light.svg" alt="Grant Copilot. Federal data evidence for grant writers, cited down to the variable. Emory University, 2026. Private repository, demo on request. Business problem: Small nonprofits need quantitative evidence of community need to win grants, but federal data from the Census Bureau, HMDA, CDC PLACES, and the SBA spans thousands of variables and releases, and few nonprofits have analysts to navigate it. Solution: A grant writer asks a question in plain English and receives a cited narrative of statistics, trends, and peer comparisons, each traceable to a specific dataset, variable, year, and geography. My contributions: Peer-matching logic across Census releases, multi-year queries, session-aware follow-up questions, redesigned response interface, and export integrity. Built with Python, Gemini / Vertex AI, FAISS, SpatiaLite, Census ACS, HMDA, CDC PLACES, SBA, Docker." />
 </picture>
 </div>
 
