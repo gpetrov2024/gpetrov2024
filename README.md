@@ -11,7 +11,7 @@
 
 I build 0-to-1 data products and full-stack decision models that convert entrenched business problems into measured strategy and impact.
 
-I am a BBA candidate at Emory University's Goizueta Business School and an AI Research Fellow at Emory's Center for AI Learning, with client-facing experience across nonprofit and Fortune 500 engagements.
+I am a BBA candidate at Emory University's Goizueta Business School and an AI Research Fellow at Emory University's Center for AI Learning, with client-facing experience across nonprofit and Fortune 500 engagements.
 
 ## Selected Work
 
